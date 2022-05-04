@@ -1,6 +1,6 @@
 ## Why does this exist?
 
-It was created as my bachelor thesis.
+It was created as my bachelor thesis and because vulnerability like the Touchlink one should not even exist!
 
 ## Related projects
 
