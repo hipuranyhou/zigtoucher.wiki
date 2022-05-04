@@ -23,4 +23,4 @@ $ cd zigtoucher
 $ ./setup-ubuntu-20.04.4-desktop-amd64.sh
 ```
 
-**We are done now!**
+**We are done now!** Let's continue with [configuring](Configuration) zigtoucher.
