@@ -1,6 +1,6 @@
 ## General
 
-Zigtoucher provides very fine configurability. Every setting is optional since we provide sensible defaults. These defaults can be seen in the [default configuration file](). One has three options to specify configuration values, configuration file, command line options and runtime parameters.
+Zigtoucher provides very fine configurability. Every setting is optional since we provide sensible defaults. These defaults can be seen in the [default configuration file](https://github.com/Hipuranyhou/zigtoucher/blob/main/setup/config/zigtoucher.yml). One has three options to specify configuration values, configuration file, command line options and runtime parameters.
 
 ## Types
 
