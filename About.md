@@ -1,0 +1,19 @@
+## Why does this exist?
+
+It was created as my bachelor thesis.
+
+## Related projects
+
+There are two notable related projects.
+
+### Killerbee
+
+[Killerbee](https://github.com/riverloopsec/killerbee) exists but it does not provide tools for ZigBee Touchlink. We use their cryptographic functions.
+
+### Z3sec
+
+[Z3sec](https://github.com/IoTsec/Z3sec) existed and was able to attack Touchlink. But it is Python 2, GNU Radio 3.7 and has dead dependencies so it is unusable on modern distributions (Ubuntu 20.04 LTS / 22.04 LTS). We also provide other features like creating ZigBee networks and filtering attacks based on destination IEEE address.
+
+## Other work
+
+For this to work, it was needed to revive [scapy-radio](https://github.com/Hipuranyhou/scapy-radio) and [gr-zigbee](https://github.com/Hipuranyhou/gr-zigbee) for latest version of GNU Radio.
