@@ -3,3 +3,4 @@
 1. [Installation](Installation)
 1. [Configuration](Configuration)
 1. [Usage](Usage)
+1. [About](About)
