@@ -16,7 +16,7 @@ $ git clone https://github.com/Hipuranyhou/zigtoucher.git
 
 ## Installation
 
-We provide installation script, which should setup everything for you. It installs all dependencies using apt and external dependencies from source ([gr-foo](https://github.com/bastibl/gr-foo), [gr-ieee802-15-4](https://github.com/bastibl/gr-ieee802-15-4), [gr-zigbee](https://github.com/Hipuranyhou/gr-zigbee) and [scapy-radio](https://github.com/Hipuranyhou/scapy-radio)). This script is interactive and will ask you along the way. Please, for minimal pain after, inspect it before hand and answer yes to everything when running it. Do **not** run this script as root.
+We provide an installation script, which should set up everything. It installs all dependencies using apt and external dependencies from source ([gr-foo](https://github.com/bastibl/gr-foo), [gr-ieee802-15-4](https://github.com/bastibl/gr-ieee802-15-4), [gr-zigbee](https://github.com/Hipuranyhou/gr-zigbee) and [scapy-radio](https://github.com/Hipuranyhou/scapy-radio)). This script is interactive and will ask along the way. Please, for minimal pain after, inspect it beforehand and answer yes to everything when running it. Do **not** run this script as root.
 
 ```Shell
 $ cd zigtoucher
