@@ -1,1 +1,1 @@
-*Have a wonderful day*  🙂
+*Have a wonderful day*  (ᵔᵕᵔ)
