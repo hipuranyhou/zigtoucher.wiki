@@ -1,3 +1,5 @@
+> Everywhere in this guide **$** means user shell and **#** means root shell.
+
 ## Prerequisites
 
 Any system running minimal installation of Ubuntu 20.04 LTS with git installed. It is currently the only supported and tested distribution.
