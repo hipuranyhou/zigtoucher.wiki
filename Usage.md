@@ -24,4 +24,4 @@ If you specify some other mode than interactive, its configuration will be taken
 
 Interactive mode provides custom shell and for more information about available modes and their functions, use the inside documentation which can be accessed using `help`.
 
-![zigtoucher help dark](https://github.com/Hipuranyhou/zigtoucher/blob/main/examples/help/help-dark.png#gh-dark-mode-only)![zigtoucher help light](https://github.com/Hipuranyhou/zigtoucher/blob/main/examples/help/help-light.png#gh-light-mode-only)
+![zigtoucher help dark](https://github.com/Hipuranyhou/zigtoucher/blob/main/examples/help/help-dark.png#gh-dark-mode-only)
