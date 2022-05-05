@@ -6,7 +6,7 @@ All transceiver types, in general, can open a Wireshark window where all packets
 
 This transceiver type uses GNU Radio flowgraph to send/receive packets. If PCAP is specified, all packets are saved into it in their raw form.
 
-If you use this transceiver type, please run this before zigtoucher:
+If you use this transceiver type, please, setup your SDR before starting zigtoucher:
 
 ```Shell
 $ uhd_usrp_probe
