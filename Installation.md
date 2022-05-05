@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Any system running minimal installation of Ubuntu 20.04 LTS with git installed. It is currently the only supported and tested distribution.
+Any system running minimal installation of [Ubuntu 20.04 LTS](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview) with git installed. It is currently the only supported and tested distribution.
 
 ## Getting the source
 
