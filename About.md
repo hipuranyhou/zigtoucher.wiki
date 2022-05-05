@@ -12,8 +12,8 @@ There are two notable related projects.
 
 ### Z3sec
 
-[Z3sec](https://github.com/IoTsec/Z3sec) existed and was able to attack Touchlink. But it is Python 2, GNU Radio 3.7 and has dead dependencies so it is unusable on modern distributions (Ubuntu 20.04 LTS / 22.04 LTS). We also provide other features like creating ZigBee networks and filtering attacks based on destination IEEE address.
+[Z3sec](https://github.com/IoTsec/Z3sec) existed and was able to attack Touchlink. But it is Python 2, GNU Radio 3.7 and has dead dependencies so it is unusable on modern distributions (Ubuntu 20.04 LTS...22.04 LTS coming). We also provide other features like creating ZigBee networks and filtering attacks based on destination IEEE address.
 
 ## Other work
 
-For this to work, it was needed to revive [scapy-radio](https://github.com/Hipuranyhou/scapy-radio) and [gr-zigbee](https://github.com/Hipuranyhou/gr-zigbee) for latest version of GNU Radio.
+For this to work, it was needed to revive [scapy-radio](https://github.com/Hipuranyhou/scapy-radio) and [gr-zigbee](https://github.com/Hipuranyhou/gr-zigbee) for latest versions of GNU Radio (3.8...3.9 and 3.10 coming).
