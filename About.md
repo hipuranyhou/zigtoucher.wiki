@@ -16,4 +16,4 @@ There are two notable related projects.
 
 ## Other work
 
-For this to work, it was needed to revive [scapy-radio](https://github.com/Hipuranyhou/scapy-radio) and [gr-zigbee](https://github.com/Hipuranyhou/gr-zigbee) for latest versions of GNU Radio (3.8...3.9 and 3.10 coming).
+For this to work, it was needed to revive [scapy-radio](https://github.com/Hipuranyhou/scapy-radio) and [gr-zigbee](https://github.com/Hipuranyhou/gr-zigbee) for latest versions of GNU Radio (3.8...3.9 and 3.10 coming). ZigBee Light Link (and this means Touchlink) packet support in Scapy is based on and extends the implementation featured in this fork of [scapy-radio]().
